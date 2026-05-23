@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<style>
+    * {
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        overflow-x: hidden;
+    }
+    #menu:checked~nav{
+        right: 0;
+    }
+</style>
+
+<body>
+    <header class="flex justify-between w-full relative  Items-center p-18 max-md:p-6">
+        <a href=""><img src="https://demo.templatesjungle.com/haircut/images/main-logo.png" alt=""></a>
+        <label class="hidden max-xl:flex justify-center items-center" for="menu"><i class="fa-solid fa-bars"></i></label>
+        <input class="hidden" type="checkbox" id="menu">
+        <nav class="flex justify-center max-xl:fixed max-xl:top-0 overflow-hidden h-full  max-xl:-right-[400px] max-md:-right-[600px] max-xl:w-[400px] max-md:w-full max-xl:bg-black max-xl:text-white px-3 transition-all Items-center max-xl:flex-col gap-24">
+                            <label class="hidden max-xl:flex absolute top-5 right-5 text-white" for="menu"><i class="fa-solid fa-xmark"></i></label>
+
+            <ul class="flex justify-center items-center gap-12 max-xl:flex-col ">
+                <li><a href="" class="text-lg text-orange-800">HOME</a></li>
+                <li><a href="" class="text-lg transition-all duration-300 hover:text-orange-800">SHOP</a></li>
+                <li><a href="" class="text-lg transition-all duration-300 hover:text-orange-800">SERVICES</a></li>
+                <li><a href="" class="text-lg transition-all duration-300 hover:text-orange-800">BLOG</a></li>
+                <li><a href="" class="text-lg transition-all duration-300 hover:text-orange-800">PAGES</a></li>
+                <li><a href="" class="text-lg text-orange-800">GET PRO</a></li>
+            </ul>
+            <ul class="flex justify-center items-center  gap-3">
+                <li><a href="#" class="text-lg transition-all duration-300 hover:text-orange-800"><i
+                            class="fa-solid fa-magnifying-glass"></i></a></li>
+                <li><a href="#" class="text-lg transition-all duration-300 hover:text-orange-800"><i
+                            class="fa-solid fa-user-secret"></i></a></li>
+                <li><a href="#" class="text-lg transition-all duration-300 hover:text-orange-800"><i
+                            class="fa-solid fa-heart"></i></a></li>
+                <li><a href="#" class="text-lg transition-all duration-300 hover:text-orange-800"><i
+                            class="fa-solid fa-cart-shopping"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="flex justify-center w-full justify-aroun max-md:flex-col-reverse">
+        <div class="w-[40%] flex justify-center items-start max-md:w-full gap-6 flex-col">
+            <h2 class="font-semibold tracking-wider  text-6xl max-xl:text-4xl max-md:text-xl">CLASSIC TRADITION<br>MEETS MODERN<br>FLAIR AT
+                HAIRCUT<br><span class="text-orange-800">BARBERSHOP</span>.</h2>
+            <button
+                class=" bg-gray-100 py-3 px-4 cursor-pointer active:scale-95 border text-2xl transition-all duration-300 hover:bg-black hover:text-white">FIX
+                YOUR DATE</button>
+        </div>
+        <div class="w-[40%] max-md:w-full">
+            <img class="max-md:w-full" src="https://demo.templatesjungle.com/haircut/images/main.jpg" alt="">
+        </div>
+    </section>
+<!-- service -->
+    <div class=" items-center gap-6 ">
+        <h6 class="items-center justify-center flex p-24 text-lg font-bold">WE OFFER</h6>
+        <h2 class="items-center justify-center flex text-4xl max-md:text-xl font-bold">WE DONT JUST CUT HAIR-WE CRAFT</h2>
+        <h2 class="text-orange-800 justify-center items-center flex text-4xl max-md:text-xl font-bold">STYLE AND CONFIDENCE</h2>
+    </div>
+    <ul class="flex justify-center items-center p-18 gap-34 flex-wrap">
+        <li class="flex justify-center items-center flex-col p-3">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24">
+                <title>Content Cut SVG Icon</title>
+                <path
+                    d="M9.64 7.64c.23-.5.36-1.05.36-1.64 0-2.21-1.79-4-4-4S2 3.79 2 6s1.79 4 4 4c.59 0 1.14-.13 1.64-.36L10 12l-2.36 2.36C7.14 14.13 6.59 14 6 14c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4c0-.59-.13-1.14-.36-1.64L12 14l7 7h3v-1L9.64 7.64zM6 8c-1.1 0-2-.89-2-2s.9-2 2-2 2 .89 2 2-.9 2-2 2zm0 12c-1.1 0-2-.89-2-2s.9-2 2-2 2 .89 2 2-.9 2-2 2zm6-7.5c-.28 0-.5-.22-.5-.5s.22-.5.5-.5.5.22.5.5-.22.5-.5.5zM19 3l-6 6 2 2 7-7V3z"
+                    fill="#c29800" />
+            </svg>
+            <h3 class="flex justify-center items-center font-bold p-2">HAIR CUTTING</h3>
+            <p>Precise, stylish, and tailored cuts<br> designed to match your personality.</p>
+        </li>
+        <li class="flex justify-center items-center flex-col p-3">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+                <title>Straight Razor SVG Icon</title>
+                <g fill="none" stroke="#c6a739" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+                    <rect width="38" height="6" x="3.609" y="36.534" rx="2" transform="rotate(-10 3.61 36.534)" />
+                    <path
+                        d="m44 40l-4-4M8 4l18.385 18.385l-4.243 4.242L9.414 13.9c-2.828-2.83-2.828-4.243-2.828-5.657C6.586 6.828 8 4 8 4m0 0l18 18l9 9" />
+                </g>
+            </svg>
+            <h3 class="flex justify-center items-center font-bold p-2">RAZOR SHAVE</h3>
+            <p>Experience the smooth, refreshing<br> finish of a traditional straight shave.</p>
+        </li>
+        <li class="flex justify-center items-center flex-col p-3">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24">
+                <title>Shower Outline Rounded SVG Icon</title>
+                <path fill="#c29800"
+                    d="M8.076 16.923q-.328 0-.548-.221q-.22-.222-.22-.55t.221-.547t.55-.22t.547.221t.22.55t-.222.547t-.549.22m3.924 0q-.328 0-.548-.221t-.22-.55t.221-.547t.55-.22t.547.221t.22.55t-.221.547t-.55.22m3.924 0q-.328 0-.548-.221t-.22-.55t.222-.547q.221-.22.549-.22t.547.221t.22.55t-.221.547t-.55.22M6.77 13q-.31 0-.54-.23T6 12.23V12q0-2.361 1.594-4.071T11.5 6.023V4.5q0-.213.144-.356T12.001 4t.356.144t.143.356v1.523q2.312.196 3.906 1.906T18 12v.23q0 .31-.23.54t-.54.23zM7 12h10q0-2.075-1.463-3.537T12 7T8.463 8.463T7 12m1.076 7.846q-.328 0-.548-.221q-.22-.222-.22-.55t.221-.547t.55-.22t.547.221t.22.55t-.222.547t-.549.22m3.924 0q-.328 0-.548-.221q-.22-.222-.22-.55t.221-.547t.55-.22t.547.221t.22.55t-.221.547t-.55.22m3.924 0q-.328 0-.548-.221q-.22-.222-.22-.55t.222-.547t.549-.22t.547.221t.22.55t-.221.547t-.55.22M12 12" />
+            </svg>
+            <h3 class="flex justify-center items-center font-bold p-2">SHOWER & WASH</h3>
+            <p>A relaxing head wash and scalp<br> massage for total rejuvenation.</p>
+        </li>
+        <li class="flex justify-center items-center flex-col p-3">
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 256 256">
+                <title>Hair Dryer Thin SVG Icon</title>
+                <path fill="#c29800"
+                    d="M196 88a28 28 0 1 0-28 28a28 28 0 0 0 28-28m-28 20a20 20 0 1 1 20-20a20 20 0 0 1-20 20m-5.15 104a12 12 0 0 0 10.92-7l32-70.39A60 60 0 0 0 168 28a5 5 0 0 0-.66.05L30 50.94a12 12 0 0 0-10 11.84v50.44a12 12 0 0 0 10 11.84l102 17V200a12 12 0 0 0 12 12h4v4a36 36 0 0 0 36 36h16a4 4 0 0 0 0-8h-16a28 28 0 0 1-28-28v-4ZM28 113.22V62.78a4 4 0 0 1 3.34-4L168.33 36a52 52 0 0 1 0 104l-137-22.83a4 4 0 0 1-3.33-3.95M140 200v-56.61l27.34 4.61a5 5 0 0 0 .66.05a59.6 59.6 0 0 0 25.46-5.69l-27 59.34a4 4 0 0 1-3.64 2.35H144a4 4 0 0 1-4-4.05" />
+            </svg>
+            <h3 class="flex justify-center items-center font-bold p-2">BLOW DRYER STYLING</h3>
+            <p>Get that perfect finish with our expert<br> blow-dry and styling techniques.</p>
+        </li>
+    </ul>
+    <section class="flex justify-between items-start  gap-3 max-lg:flex-col w-full p-3">
+        <div class="w-[40%] max-lg:w-full ">
+            <img class="w-full" src="https://demo.templatesjungle.com/haircut/images/about-us.jpg" alt="">
+        </div>
+        <div class="flex flex-col items-start gap-12">
+            <h4 class="font-bold  text-2xl">ABOUT US</h4>
+            <h2 class="font-bold  text-4xl max-md:text-xl">CLASSIC & AUTHENTIC<br><span class="text-orange-800">BARBERSHOP FEEL.</span>
+            </h2>
+            <p>At Haircut, we believe a great haircut is more than just style it's confidence.<br> Our skilled barbers
+                combine precision, creativity, and years of experience to<br> give every client a personalized look that
+                fits their lifestyle.<br>
+                From classic cuts to trendy fades, we deliver the perfect grooming experience every time.
+            </p>
+            <button
+                class=" bg-gray-100 py-3 px-4 cursor-pointer active:scale-95 border text-2xl transition-all duration-300 hover:bg-black hover:text-white">READ
+                MORE ABOUT US</button>
+        </div>
+    </section>
+    <section class="flex justify-center items-center w-full p-18 flex-col ">
+        <div class="flex justify-center items-center flex-col gap-6">
+            <h4 class="items-center justify-center flex text-lg font-bold ">OUR SERVICES</h4>
+            <h2 class="items-center justify-center flex-col flex text-4xl font-bold max-md:text-xl">PROFESSIONAL GROOMING FOR
+                EVERY<span class="text-orange-800 justify-center items-center flex text-4xl max-md:text-xl font-bold">GENTLEMAN</span>
+            </h2>
+        </div>
+        <div class="w-full flex justify-center items-center flex-wrap gap-3">
+            <div class="w-[400px] p-3 flex justify-center items-center flex-col">
+                <img class="w-full h-[300px] object-cover"
+                    src="https://demo.templatesjungle.com/haircut/images/service-img1.jpg" alt="">
+                <h3>BEARD TRIMMING</h3>
+                <p>Keep your beard neat, defined, and shaped to enhance your features.</p>
+                <span class="text-orange-800">50$</span>
+            </div>
+            <div class="w-[400px] p-3 flex justify-center items-center flex-col">
+                <img class="w-full h-[300px] object-cover"
+                    src="https://demo.templatesjungle.com/haircut/images/service-img2.jpg" alt="">
+                <h3>HAIR COLORING</h3>
+                <p>Subtle tones or bold transformations our coloring experts bring your vision to life.</p>
+                <span class="text-orange-800">80$</span>
+            </div>
+            <div class="w-[400px] p-3 flex justify-center items-center flex-col">
+                <img class="w-full h-[300px] object-cover"
+                    src="https://demo.templatesjungle.com/haircut/images/service-img3.jpg" alt="">
+                <h3>CLASSIC HAIRCUT</h3>
+                <p>A timeless trim perfected by skilled hands. Get a clean, fresh style.</p>
+                <span class="text-orange-800">90$</span>
+            </div>
+            <div class="w-[400px] p-3 flex justify-center items-center flex-col">
+                <img class="w-full h-[300px] object-cover"
+                    src="https://demo.templatesjungle.com/haircut/images/service-img4.jpg" alt="">
+                <h3>HOT TOWEL SHAWE</h3>
+                <p>Indulge in the ultimate relaxing shave with a soothing hot towel finish.</p>
+                <span class="text-orange-800">40$</span>
+            </div>
+            <div class="w-[400px] p-3 flex justify-center items-center flex-col">
+                <img class="w-full h-[300px] object-cover"
+                    src="https://demo.templatesjungle.com/haircut/images/service-img5.jpg" alt="">
+                <h3>FACIAL & SKIN CARE</h3>
+                <p>Refresh and revitalize your skin with our deep-cleaning facial treatments.</p>
+                <span class="text-orange-800">79$</span>
+            </div>
+            <div class="w-[400px] p-3 flex justify-center items-center flex-col">
+                <img class="w-full h-[300px] object-cover"
+                    src="https://demo.templatesjungle.com/haircut/images/service-img6.jpg" alt="">
+                <h3>HEAD MASSAGE</h3>
+                <p>Ease tension and improve scalp health with a calming head massage.</p>
+                <span class="text-orange-800">39$</span>
+            </div>
+            <div class="w-[400px] p-3 flex justify-center items-center flex-col">
+                <img class="w-full h-[300px] object-cover"
+                    src="https://demo.templatesjungle.com/haircut/images/service-img7.jpg" alt="">
+                <h3>WAX & GROOM</h3>
+                <p>From eyebrows to neckline, we keep your edges clean and sharp.</p>
+                <span class="text-orange-800">95$</span>
+            </div>
+            <div class="w-[400px] p-3 flex justify-center items-center flex-col">
+                <img class="w-full h-[300px] object-cover"
+                    src="https://demo.templatesjungle.com/haircut/images/service-img8.jpg" alt="">
+                <h3>KIDS HAIRCUT</h3>
+                <p>Gentle and patient barbers ensure your little one gets the perfect cut with care.</p>
+                <span class="text-orange-800">45$</span>
+            </div>
+        </div>
+        <button
+            class=" bg-gray-100 py-3 px-4 cursor-pointer active:scale-95 border text-2xl transition-all duration-300 hover:bg-black hover:text-white">MORE
+            SERVICES</button>
+    </section>
+    <section class="mb-24">
+        <ul class="flex justify-center items-center gap-3">
+            <li><i class="fa-solid fa-star"></i></li>
+            <li><i class="fa-solid fa-star"></i></li>
+            <li><i class="fa-solid fa-star"></i></li>
+            <li><i class="fa-solid fa-star"></i></li>
+            <li><i class="fa-solid fa-star"></i></li>
+        </ul>
+        <p class="flex justify-center items-center text-4xl p-10 text-center text-gray-700 max-md:text-xl">“Absolutely the best
+            barbershop in town! The team at Haircut knows exactly what<br> style suits you. The atmosphere is chill, the
+            barbers are professional, and I always<br> leave looking my best.”</p>
+        <div class="flex justify-center items-center gap-3">
+            <img src="https://demo.templatesjungle.com/haircut/images/reviewer1.jpg" alt="">
+            <div>
+                <h3 class="font-bold">JASON M.</h3>
+                <p>2 months ago</p>
+            </div>
+        </div>
+    </section>
+    <section class="flex flex-col justify-center items-center gap-12">
+        <div class="items-center gap-2">
+            <h4 class="items-center justify-center flex text-lg font-bold">OUR SPECIALIST</h4>
+            <h2 class="items-center justify-center flex text-4xl font-bold gap-3 max-md:text-xl">MEET OUR <span
+                    class="text-orange-800">BARBERS.</span></h2>
+        </div>
+        <div class="flex justify-center items-center gap-6 flex-wrap ">
+            <div class="w-[400px] group p-2 flex justify-center items-center gap-3 flex-col">
+                <div class="overflow-hidden">
+                    <img class="w-full h-[500px] transition-all duration-300 group-hover:scale-110 object-cover"
+                        src="https://demo.templatesjungle.com/haircut/images/team1.jpg" alt="">
+                </div>
+                <h3 class="font-bold transition-all duration-300 hover:text-orange-800">RYAN COLE</h3>
+                <p class="text-xl text-center">Master barber with a passion for precision and detail.</p>
+                <ul class="flex justify-center items-center gap-3">
+                    <li><a href="" class="transition-all duration-300 hover:text-orange-800"><i
+                                class="fa-brands fa-facebook-f"></i></a></li>
+                    <li><a href="" class="transition-all duration-300 hover:text-orange-800"><i
+                                class="fa-brands fa-twitter"></i></a></li>
+                    <li><a href="" class="transition-all duration-300 hover:text-orange-800"><i
+                                class="fa-brands fa-instagram"></i></a></li>
+                </ul>
+            </div>
+            <div class="w-[400px] group p-2 flex justify-center items-center gap-3 flex-col">
+                <div class="overflow-hidden">
+                    <img class="w-full h-[500px] transition-all duration-300 group-hover:scale-110 object-cover"
+                        src="https://demo.templatesjungle.com/haircut/images/team2.jpg" alt="">
+                </div>
+                <h3 class="font-bold transition-all duration-300 hover:text-orange-800">LIAM PARKER</h3>
+                <p class="text-xl text-center">Expert in modern fades and clean razor finishes.</p>
+                <ul class="flex justify-center items-center gap-3">
+                    <li><a href="" class="transition-all duration-300 hover:text-orange-800"><i
+                                class="fa-brands fa-facebook-f"></i></a></li>
+                    <li><a href="" class="transition-all duration-300 hover:text-orange-800"><i
+                                class="fa-brands fa-twitter"></i></a></li>
+                    <li><a href="" class="transition-all duration-300 hover:text-orange-800"></a><i
+                            class="fa-brands fa-instagram"></i></li>
+                </ul>
+            </div>
+            <div class="w-[400px] group p-2 flex justify-center items-center gap-3 flex-col">
+                <div class="overflow-hidden">
+                    <img class="w-full h-[500px] transition-all duration-300 group-hover:scale-110 object-cover"
+                        src="https://demo.templatesjungle.com/haircut/images/team3.jpg" alt="">
+                </div>
+                <h3 class="font-bold transition-all duration-300 hover:text-orange-800">ETHAN JAMES</h3>
+                <p class="text-xl text-center">Known for his classic scissor work and friendly vibe.</p>
+                <ul class="flex justify-center items-center gap-3">
+                    <li><a href="" class="transition-all duration-300 hover:text-orange-800"><i
+                                class="fa-brands fa-facebook-f"></i></a></li>
+                    <li><a href="" class="transition-all duration-300 hover:text-orange-800"><i
+                                class="fa-brands fa-twitter"></i></a></li>
+                    <li><a href="" class="transition-all duration-300 hover:text-orange-800"><i
+                                class="fa-brands fa-instagram"></i></a></li>
+                </ul>
+            </div>
+            <div class="w-[400px] group p-2 flex justify-center items-center gap-3 flex-col">
+                <div class="overflow-hidden">
+                    <img class="w-full h-[500px] transition-all duration-300 group-hover:scale-110 object-cover"
+                        src="https://demo.templatesjungle.com/haircut/images/team4.jpg" alt="">
+                </div>
+                <h3 class="font-bold transition-all duration-300 hover:text-orange-800">NOAH REED</h3>
+                <p class="text-xl text-center">Styling specialist who can transform any look effortlessly.</p>
+                <ul class="flex justify-center items-center gap-3">
+                    <li><a href="" class="transition-all duration-300 hover:text-orange-800"><i
+                                class="fa-brands fa-facebook-f"></i></a></li>
+                    <li><a href="" class="transition-all duration-300 hover:text-orange-800"><i
+                                class="fa-brands fa-twitter"></i></a></li>
+                    <li><a href="" class="transition-all duration-300 hover:text-orange-800"><i
+                                class="fa-brands fa-instagram"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <section class="flex justify-center max-lg:flex-col items-center">
+        <div class=" w-full">
+            <img class="w-full object-cover" src="https://demo.templatesjungle.com/haircut/images/book-now.jpg" alt="">
+        </div>
+        <div class="w-full flex justify-center items-start gap-6 flex-col p-12">
+            <h4 class="font-bold text-2xl max-md:text-xl">BOOK YOUR NEXT CUT</h4>
+            <h2 class="font-bold text-4xl max-md:text-xl">LOOK SHARP.FEEL<br>FRESH.<span class="text-orange-800">EVERY DAY</span></h2>
+            <p >Ready for a new style or just a clean trim? Schedule your<br> appointment today and let our expert barbers
+                give you the perfect<br> cut and grooming experience you deserve. Walk out confident —<br> because at Haircut,
+                your style speaks before you do.</p>
+            <button class=" bg-gray-100 py-3 px-4 cursor-pointer active:scale-95 border text-2xl transition-all duration-300 hover:bg-black hover:text-white">FIX YOUR DATE NOW</button>
+        </div>
+    </section>
+    <section class="flex flex-col py-12 justify-center items-center gap-12">
+        <div class="items-center
+        flex flex-col gap-6">
+            <h4 class="items-center justify-center flex text-lg font-bold max-md:text-xl">OUR SHOP</h4>
+            <h2 class=" text-4xl font-bold text-center gap-3 max-md:text-xl">Exceptional cuts and luxurious<br> shaves at our <span class="text-orange-800">barbershop.</span></h2>
+        </div>
+        <div class="flex justify-center items-start gap-6 flex-wrap ">
+            <div>
+                <img  class="w-full h-[300px] object-cover" src="https://demo.templatesjungle.com/haircut/images/item-1.jpg" alt="">
+                <h3>AFTERSHAVE BALM</h3>
+                <span class="text-orange-800">$100</span>
+            </div>
+            <div>
+                <img  class="w-full h-[300px] object-cover" src="https://demo.templatesjungle.com/haircut/images/item-2.jpg" alt="">
+                <h3>BEARD OIL - CEDARWOOD<br>SCENT</h3>
+                <span class="text-orange-800">$140</span>
+            </div>
+            <div>
+                <img  class="w-full h-[300px] object-cover" src="https://demo.templatesjungle.com/haircut/images/item-3.jpg" alt="">
+                <h3>MEN'S STYLING GEL</h3>
+                <span class="text-orange-800">$120</span>
+            </div>
+            <div>
+                <img  class="w-full h-[300px] object-cover" src="https://demo.templatesjungle.com/haircut/images/item-4.jpg" alt="">
+                <h3>HAIR POMMADE - MATTE FINISH</h3>
+                <span class="text-orange-800">$150</span>
+            </div>
+        </div>
+    </section>
+    <section class="flex flex-col py-12 justify-center items-center gap-12">
+        <div class="items-center
+        flex flex-col gap-6">
+            <h4 class="items-center justify-center flex text-lg font-bold">OUR BLOG</h4>
+            <h2 class=" text-4xl font-bold text-center gap-3 max-md:text-xl">FROM THE BARBER'S CHAIN</h2>
+        </div>
+        <div class="flex justify-center items-start gap-6 flex-wrap ">
+            <div>
+                <img class="w-full h-[300px] object-cover" src="https://demo.templatesjungle.com/haircut/images/blog-1.jpg" alt="">
+                <p>10 FEB,SUN</p>
+                <h4 class="font-bold hover:text-orange-800">Top 5 Haircuts Every Man Should Try<br> This Year</h4>
+            </div>
+            <div>
+                <img class="w-full h-[300px] object-cover" src="https://demo.templatesjungle.com/haircut/images/blog-3.jpg" alt="">
+                <p>15 MAR,MON</p>
+                <h4 class="font-bold hover:text-orange-800">The Art of Beard Maintenance: Pro<br> Tips from Our Barbers</h4>
+            </div>
+            <div>
+                <img class="w-full h-[300px] object-cover" src="https://demo.templatesjungle.com/haircut/images/blog-2.jpg" alt="">
+                <p>22 FEB,FRI</p>
+                <h4 class="font-bold hover:text-orange-800">Why a Good Haircut Boosts Your<br> Confidence Instantly</h4>
+            </div>
+        </div>
+        <button class=" bg-gray-100 py-3 px-4 cursor-pointer active:scale-95 border text-2xl transition-all duration-300 hover:bg-black hover:text-white">MORE BLOG POSTS</button>
+    </section>
+    <div class="py-12">
+        <ul class="flex justify-center items-center flex-wrap gap-24">
+            <li><a class="opacity-50 transition-all duration-300 hover:opacity-100" href="#"><img src="https://demo.templatesjungle.com/haircut/images/logo1.png" alt=""></a></li>
+            <li><a  class="opacity-50 transition-all duration-300 hover:opacity-100" href="#"><img src="https://demo.templatesjungle.com/haircut/images/logo2.png" alt=""></a></li>
+            <li><a  class="opacity-50 transition-all duration-300 hover:opacity-100" href="#"><img src="https://demo.templatesjungle.com/haircut/images/logo3.png" alt=""></a></li>
+            <li><a  class="opacity-50 transition-all duration-300 hover:opacity-100" href="#"><img src="https://demo.templatesjungle.com/haircut/images/logo4.png" alt=""></a></li>
+            <li><a  class="opacity-50 transition-all duration-300 hover:opacity-100" href="#"><img src="https://demo.templatesjungle.com/haircut/images/logo5.png" alt=""></a></li>
+        </ul>
+    </div>
+    <footer class="bg-black flex flex-col gap-6 justify-center items-center">
+        <div class="flex justify-center items-center w-full">
+            <ul class="gap-12  flex justify-center flex-wrap  items-center p-6" >
+                <li class="text-white text-xl flex justify-center  items-center"><i class="fa-solid fa-location-dot text-orange-600 text-4xl"></i>123 Innovation Street,New York,NY</li>
+                <li class="text-white text-xl flex justify-center  items-center"><i class="fa-regular fa-envelope text-orange-600 text-4xl"></i>youremail@gmail.com</li>
+                <li class="text-white text-xl flex justify-center  items-center"><i class="fa-solid fa-phone text-orange-600 text-4xl"></i>888 333 9999</li>
+            </ul>
+        </div>
+        <div class="w-full flex justify-center items-center max-sm:justify-start gap-6 flex-wrap p-10">
+            <div class="flex justify-center items-start flex-col">
+                <img src="https://demo.templatesjungle.com/haircut/images/main-logo-white.png" alt="">
+                <p class="text-white p-3">At Haircut, we combine classic<br> barbering with modern style to help<br> men look sharp. Precision cuts, expert<br> grooming, and good vibes</p>
+                <input type="text" class="text-white p-3" placeholder="Write Your Email Here">
+                <ul class="flex justify-center items-center">
+                    <li><a class="text-gray-400 transition-all duration-300 hover:text-orange-600 text-2xl" href=""><i class="fa-brands fa-facebook-f"></i></a></li>
+                    <li><a class="text-gray-400 transition-all duration-300 hover:text-orange-600 text-2xl" href=""><i class="fa-brands fa-instagram "></i></a></li>
+                    <li><a class="text-gray-400 transition-all duration-300 hover:text-orange-600 text-2xl" href=""><i class="fa-brands fa-twitter "></i></a></i></li>
+                    <li><a class="text-gray-400 transition-all duration-300 hover:text-orange-600 text-2xl" href=""><i class="fa-brands fa-linkedin-in  hover:text-orange-600"></i></a></li>
+                    <li><a class="text-gray-400 transition-all duration-300 hover:text-orange-600 text-2xl" href=""><i class="fa-brands fa-youtube  hover:text-orange-600"></i></a></li>
+                </ul>
+            </div>
+            <div class="flex justify-center items-center flex-col max-sm:w-full max-sm:items-start">
+                <h3 class="font-bold text-white">QUICK LINKS</h3>
+                <ul class="text-white">
+                    <li><a class="duration-300 transition-all hover:text-orange-600" href="">Home</a></li>
+                    <li><a class="duration-300 transition-all hover:text-orange-600" href="">About Us</a></li>
+                    <li><a class="duration-300 transition-all hover:text-orange-600" href="">Our Services</a></li>
+                    <li><a class="duration-300 transition-all hover:text-orange-600" href="">Shop</a></li>
+                    <li><a class="duration-300 transition-all hover:text-orange-600" href="">Blog</a></li>
+                </ul>
+            </div>
+            <div class="flex justify-center items-center flex-col  max-sm:w-full max-sm:items-start">
+                <h3 class="font-bold text-white">OUR SERVICES</h3>
+                <ul class="text-white">
+                    <li><a class="duration-300 transition-all hover:text-orange-600" href="">Hair Cutting</a></li>
+                    <li><a class="duration-300 transition-all hover:text-orange-600" href="">Razor Shave</a></li>
+                    <li><a class="duration-300 transition-all hover:text-orange-600" href="">Shower & Wash</a></li>
+                    <li><a class="duration-300 transition-all hover:text-orange-600" href="">Blow Dryer Styling</a></li>
+                    <li><a class="duration-300 transition-all hover:text-orange-600" href="">Beard Trim</a></li>
+                </ul>
+            </div>
+            <div class="flex justify-center items-center flex-col max-sm:w-full max-sm:items-start">
+                <h3 class="font-bold text-white">MORE OFFERS</h3>
+                <ul class="text-white">
+                    <li><a class="duration-300 transition-all hover:text-orange-600" href="">Hair Coloring</a></li>
+                    <li><a class="duration-300 transition-all hover:text-orange-600" href="">Facial & Skin Care</a></li>
+                    <li><a class="duration-300 transition-all hover:text-orange-600" href="">Head Massage</a></li>
+                    <li><a class="duration-300 transition-all hover:text-orange-600" href="">Grey Blending</a></li>
+                    <li><a class="duration-300 transition-all hover:text-orange-600" href="">Modern Fade</a></li>
+                </ul>
+            </div>
+        </div>
+        <div></div>
+    </footer>
+</body>
+
+</html>
